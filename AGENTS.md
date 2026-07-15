@@ -27,9 +27,11 @@ what came before it.
    violate. Read this before writing any code — it determines where new
    code lives and which patterns are and aren't allowed.
 
-3. **`context/ui-context.md`** — visual language. Theme, color tokens,
-   typography, border radius scale, component library conventions,
-   layout patterns, and icon rules. Read this before touching any UI
+3. **`context/ui-context.md`** — visual language: theme and mode
+   support, design tokens (color, spacing, typography, radius,
+   elevation, z-index, motion), breakpoints, component library
+   conventions, component states, layout patterns, icon rules, and
+   accessibility minimums. Read this before touching any UI
    code so new components reuse existing design tokens instead of
    inventing new ones.
 

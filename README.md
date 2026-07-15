@@ -21,7 +21,7 @@ guessing and starts executing your vision cleanly.
    | - | ------------------------------- | ------------------------------------------------ |
    | 1 | `context/overview.md`         | What you're building, for whom, and why           |
    | 2 | `context/architecture.md`     | Stack, boundaries, auth, integrations, deployment, invariants |
-   | 3 | `context/ui-context.md`       | Theme, colors, typography, component conventions  |
+   | 3 | `context/ui-context.md`       | Design tokens, component states, layout, accessibility |
    | 4 | `context/code-standards.md`   | Folder structure, naming, and lint/style conventions |
    | 5 | `context/ai-workflow-rules.md`| How work gets scoped, split, and delivered        |
    | 6 | `context/progress-tracker.md` | Current phase, active claims, open questions      |
