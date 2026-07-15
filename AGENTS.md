@@ -19,12 +19,13 @@ what came before it.
    first because every decision downstream (stack, UI, standards) only
    makes sense in service of what the product is actually for.
 
-2. **`context/architecture.md`** — system structure. The chosen stack
-   (framework, UI layer, auth, database), what each folder/module owns,
-   the storage model, the auth and access model, and the invariants the
-   codebase must never violate. Read this before writing any code — it
-   determines where new code lives and which patterns are and aren't
-   allowed.
+2. **`context/architecture.md`** — the backbone of the system: chosen
+   stack, package decisions, what each module owns, the storage model,
+   the auth and access model, third-party integrations and payments (if
+   any), API conventions, background jobs, caching, observability,
+   environments, deployment, and the invariants the codebase must never
+   violate. Read this before writing any code — it determines where new
+   code lives and which patterns are and aren't allowed.
 
 3. **`context/ui-context.md`** — visual language. Theme, color tokens,
    typography, border radius scale, component library conventions,
@@ -32,11 +33,12 @@ what came before it.
    code so new components reuse existing design tokens instead of
    inventing new ones.
 
-4. **`context/code-standards.md`** — implementation rules. The lint/style
-   baseline (Airbnb plus the framework's official rules), TypeScript
-   conventions, framework-specific conventions, API route rules, and
-   data/storage rules. This is what "correct code" means in this
-   project, independent of whatever feature you're building.
+4. **`context/code-standards.md`** — implementation rules. Folder
+   structure strategy and naming conventions, the lint/style baseline
+   (Airbnb plus the framework's official rules), TypeScript conventions,
+   framework-specific conventions, API route rules, and data/storage
+   rules. This is what "correct code" means in this project, independent
+   of whatever feature you're building.
 
 5. **`context/ai-workflow-rules.md`** — how work gets scoped, split, and
    delivered. The development approach, when a step needs to be split
