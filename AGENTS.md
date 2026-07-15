@@ -78,13 +78,14 @@ of work done — not just the build command, and not just the ones
   architecture decisions made along the way.
 - **Before starting a unit of work, check the claims table in the "In
   Progress" section of `progress-tracker.md`.** If nobody has claimed it,
-  add a row before you start, and clear it when the unit is done. This is
-  what keeps two agents — or an agent and a human — from silently
-  colliding on the same feature.
+  add a row before you start, and move it to "Completed" when the unit
+  is done. This is what keeps two agents — or an agent and a human —
+  from silently colliding on the same feature.
 - **If implementation changes the architecture, scope, or standards
   documented in the context files, update the relevant file before
-  continuing.** The context files must never drift out of sync with the
-  actual system.
+  continuing** — see "Keeping Docs in Sync" in `ai-workflow-rules.md`
+  for the full checklist. The context files must never drift out of
+  sync with the actual system.
 - Treat every `{{double-curly}}` placeholder in the context files as a
   required field. Resolve it with the user before treating a file as
   final — do not implement against a file that still has unresolved
